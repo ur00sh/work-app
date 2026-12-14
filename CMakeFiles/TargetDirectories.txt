@@ -1,0 +1,9 @@
+C:/Users/HP/Documents/KalkulatorRazlike/build/Desktop_Qt_6_12_1_MinGW_64_bit_Release/CMakeFiles/Razlika.dir
+C:/Users/HP/Documents/KalkulatorRazlike/build/Desktop_Qt_6_12_1_MinGW_64_bit_Release/CMakeFiles/edit_cache.dir
+C:/Users/HP/Documents/KalkulatorRazlike/build/Desktop_Qt_6_12_1_MinGW_64_bit_Release/CMakeFiles/rebuild_cache.dir
+C:/Users/HP/Documents/KalkulatorRazlike/build/Desktop_Qt_6_12_1_MinGW_64_bit_Release/CMakeFiles/list_install_components.dir
+C:/Users/HP/Documents/KalkulatorRazlike/build/Desktop_Qt_6_12_1_MinGW_64_bit_Release/CMakeFiles/install.dir
+C:/Users/HP/Documents/KalkulatorRazlike/build/Desktop_Qt_6_12_1_MinGW_64_bit_Release/CMakeFiles/install/local.dir
+C:/Users/HP/Documents/KalkulatorRazlike/build/Desktop_Qt_6_12_1_MinGW_64_bit_Release/CMakeFiles/install/strip.dir
+C:/Users/HP/Documents/KalkulatorRazlike/build/Desktop_Qt_6_12_1_MinGW_64_bit_Release/CMakeFiles/Razlika_autogen_timestamp_deps.dir
+C:/Users/HP/Documents/KalkulatorRazlike/build/Desktop_Qt_6_12_1_MinGW_64_bit_Release/CMakeFiles/Razlika_autogen.dir
